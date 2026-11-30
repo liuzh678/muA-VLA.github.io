@@ -1,4 +1,7 @@
-/* A restrained paper-page layout, following the project's BEV-ODOM2 reference. */
+/* Compact project overview and task-first presentation. */
+:root { --page: #fff; }
+.site-nav { background: rgba(255,255,255,.96); }
+.paper-hero { background: #fff; }
 .nav-inner, main, .site-footer { max-width: 1080px; }
 .hero-content { max-width: 1000px; padding: 50px 20px 24px; }
 .paper-hero h1 { max-width: 960px; font-size: clamp(27px, 3vw, 37px); }
@@ -8,6 +11,10 @@
 .venue-label { max-width: 840px; margin: 14px auto 0; line-height: 1.55; }
 .hero-actions { margin-top: 19px; }
 .action-button { min-height: 43px; padding-inline: 17px; border-radius: 9px; font-size: 14px; }
+.project-overview { margin: 4px auto 44px; max-width: 810px; }
+.project-overview-figure { margin: 0; text-align: center; }
+.project-overview-figure img { display: block; width: 100%; height: auto; }
+.project-overview-figure figcaption { margin-top: 15px; color: var(--body); font-size: 15px; line-height: 1.65; }
 .video-frame { max-width: 800px; }
 .task-demos-heading { margin-bottom: 22px; }
 .task-demos-heading p { max-width: 730px; }
@@ -30,6 +37,8 @@
   .hero-subtitle { font-size: 14px; }
   .author-line { font-size: 15px; }
   .venue-label { font-size: 13px; }
+  .project-overview { margin-bottom: 32px; }
+  .project-overview-figure figcaption { font-size: 14px; }
   .hero-metrics strong { font-size: 22px; }
   .task-demo-grid { grid-template-columns: 1fr; gap: 14px; }
   .task-demo { padding: 12px; }
