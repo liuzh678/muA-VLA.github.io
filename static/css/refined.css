@@ -1,0 +1,25 @@
+/* A restrained paper-page layout, following the project's BEV-ODOM2 reference. */
+.nav-inner, main, .site-footer { max-width: 1080px; }
+.hero-content { max-width: 1000px; padding: 50px 20px 24px; }
+.paper-hero h1 { max-width: 960px; font-size: clamp(27px, 3vw, 37px); }
+.hero-subtitle { max-width: 760px; margin-top: 15px; font-size: 15px; }
+.author-line { margin-top: 21px; font-size: 16px; }
+.affiliation-line { max-width: 900px; font-size: 13px; }
+.venue-label { max-width: 840px; margin: 14px auto 0; line-height: 1.55; }
+.hero-actions { margin-top: 19px; }
+.action-button { min-height: 43px; padding-inline: 17px; border-radius: 9px; font-size: 14px; }
+.video-frame { max-width: 800px; }
+.hero-metrics { max-width: 980px; margin-inline: auto; }
+.hero-metrics > div { padding: 15px 10px; }
+.hero-metrics strong { font-size: 25px; }
+.section-band { margin-block: 36px; }
+.section-heading h2 { font-size: clamp(24px, 2.6vw, 31px); }
+
+@media (max-width: 640px) {
+  .hero-content { padding: 35px 16px 22px; }
+  .paper-hero h1 { font-size: 27px; }
+  .hero-subtitle { font-size: 14px; }
+  .author-line { font-size: 15px; }
+  .venue-label { font-size: 13px; }
+  .hero-metrics strong { font-size: 22px; }
+}
